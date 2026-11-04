@@ -1,0 +1,6 @@
+# Base (necesario)
+pywebview
+psutil
+requests
+SpeechRecognition
+pyttsx3

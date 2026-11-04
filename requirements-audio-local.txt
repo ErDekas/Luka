@@ -1,0 +1,4 @@
+# Audio 100% local (opcional): reconocimiento de voz con faster-whisper y voz con Piper
+faster-whisper
+numpy
+piper-tts

@@ -1,0 +1,57 @@
+{
+  "_ayuda": "Aquí defines qué puede abrir Luka. Los cambios se aplican sin reiniciar. Los nombres que empiezan por _ se ignoran.",
+
+  "sitios": {
+    "youtube": "https://www.youtube.com",
+    "google": "https://www.google.com",
+    "gmail": "https://mail.google.com",
+    "github": "https://github.com",
+    "whatsapp": "https://web.whatsapp.com",
+    "twitch": "https://www.twitch.tv",
+    "netflix": "https://www.netflix.com",
+    "claude": "https://claude.ai"
+  },
+
+  "aplicaciones": {
+    "calculadora": {
+      "alias": ["calc"],
+      "Windows": "calc", "Darwin": "Calculator", "Linux": "gnome-calculator"
+    },
+    "bloc de notas": {
+      "alias": ["notepad", "editor de texto"],
+      "Windows": "notepad", "Darwin": "TextEdit", "Linux": "gedit"
+    },
+    "explorador": {
+      "alias": ["explorador de archivos", "archivos"],
+      "Windows": "explorer", "Darwin": "Finder", "Linux": "nautilus"
+    },
+    "terminal": {
+      "alias": ["consola", "cmd"],
+      "Windows": "cmd", "Darwin": "Terminal", "Linux": "gnome-terminal"
+    },
+    "visual studio code": {
+      "alias": ["vscode", "vs code", "code"],
+      "Windows": "code", "Darwin": "Visual Studio Code", "Linux": "code"
+    },
+    "chrome": {
+      "alias": ["google chrome", "navegador"],
+      "Windows": "chrome", "Darwin": "Google Chrome", "Linux": "google-chrome"
+    },
+    "spotify": {
+      "Windows": "spotify", "Darwin": "Spotify", "Linux": "spotify"
+    },
+    "discord": {
+      "Windows": "discord", "Darwin": "Discord", "Linux": "discord"
+    },
+    "steam": {
+      "Windows": "steam://open/main", "Darwin": "Steam", "Linux": "steam"
+    },
+
+    "_ejemplo_mi_juego": {
+      "alias": ["mi juego", "el juego"],
+      "Windows": "C:\\Ruta\\a\\mi_juego.exe",
+      "Darwin": "/Applications/MiJuego.app",
+      "Linux": "/home/tu_usuario/mi_juego/ejecutar.sh"
+    }
+  }
+}

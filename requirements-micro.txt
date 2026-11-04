@@ -1,0 +1,3 @@
+# Soporte de micrófono. Va aparte porque en algunas versiones de Python no tiene instalador
+# y, si fallara dentro de requirements.txt, pip abortaría y no instalaría NADA.
+PyAudio

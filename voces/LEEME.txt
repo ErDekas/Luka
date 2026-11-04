@@ -1,0 +1,6 @@
+Aquí van las voces de Piper (cada voz son 2 archivos: NOMBRE.onnx y NOMBRE.onnx.json).
+Descarga la recomendada desde la raíz del proyecto con:
+
+    python -m piper.download_voices --download-dir voces es_ES-davefx-medium
+
+Más detalles en GUIA_INSTALACION.md (paso 4).
